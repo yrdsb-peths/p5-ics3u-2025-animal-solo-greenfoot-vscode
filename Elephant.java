@@ -8,9 +8,12 @@ import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
  */
 
 public class Elephant extends Actor
-{    
+{   
+    GreenfootSound elephantSound = new GreenfootSound("elephantcub.mp3");
+
     public void act()
     {
+        
         // moves the elephant left and right by one unit
         if (Greenfoot.isKeyDown("left")) {
             move(-1);
@@ -31,6 +34,7 @@ public class Elephant extends Actor
             MyWorld world = (MyWorld) getWorld();
             world.spawnApple();
             world.increaseScore();
+            elephantSound.play();
         }
     }
     
